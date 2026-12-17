@@ -9,7 +9,7 @@
   ],
   "scripts": {
     "dev": "npm run dev --workspace @app/web",
-    "build": "npm run build --workspace @app/shared && npm run build --workspace @app/web",
+    "build": "node ../../node_modules/typescript/bin/tsc --noEmit && node ../../node_modules/vite/bin/vite.js build",
     "typecheck": "npm run build --workspace @app/shared && npm run typecheck --workspace @app/web",
     "preview": "npm run preview --workspace @app/web"
   },

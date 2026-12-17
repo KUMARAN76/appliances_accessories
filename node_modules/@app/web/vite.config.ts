@@ -6,7 +6,7 @@ import { defineConfig } from 'vitest/config';
 const API = process.env.VITE_DEV_API_PROXY;
 
 export default defineConfig({
-  base: '/appliances_accessories/',
+  base: '/',
   plugins: [react(), tailwindcss()],
   resolve: { alias: { '@': resolve(import.meta.dirname, 'src') } },
   server: {
