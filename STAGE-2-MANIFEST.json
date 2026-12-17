@@ -1,0 +1,23 @@
+{
+  "project": "Appliance Parts Static Website",
+  "stage": 2,
+  "status": "data-model-and-json-provider-added; UI migration pending stage 3",
+  "added": [
+    "public/data/categories.json",
+    "public/data/products/ac-parts.json",
+    "public/data/products/washing-machine-parts.json",
+    "public/data/products/refrigerator-parts.json",
+    "public/data/products/appliances.json",
+    "public/data/services.json",
+    "public/data/business.json",
+    "public/data/README.md",
+    "src/types/catalogue.ts",
+    "src/services/catalogue.repository.ts"
+  ],
+  "notes": [
+    "JSON is the initial source of truth for static catalogue data.",
+    "Repository interface isolates data access for a later API implementation.",
+    "Sample product records are placeholders, not confirmed inventory.",
+    "Existing pages are not yet switched from API hooks; that integration is in Stage 3 and subsequent stages."
+  ]
+}

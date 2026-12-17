@@ -1,0 +1,17 @@
+{
+  "stage": 3,
+  "name": "Products and product details",
+  "status": "implemented; production build not verified",
+  "changes": [
+    "Connected the Products page to the JSON catalogue repository instead of the products and categories API endpoints.",
+    "Added client-side category filtering, search, sorting and pagination over JSON product records.",
+    "Connected product detail routes to JSON product records and related products.",
+    "Added condition labels for used, seconds and refurbished products while retaining the existing product card styling.",
+    "Mapped the static catalogue data to the existing shared product DTO shape to preserve existing components."
+  ],
+  "verification": {
+    "json_parse": "passed",
+    "zip_integrity": "passed",
+    "production_build": "not verified: dependencies are not installed in this environment; build stops because zod cannot be resolved"
+  }
+}

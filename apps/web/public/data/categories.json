@@ -1,0 +1,6 @@
+[
+  {"id":"ac-parts","name":"Air Conditioner Parts","slug":"ac-parts","description":"Spare parts and accessories for air conditioners.","imageUrl":null,"isActive":true,"displayOrder":1},
+  {"id":"washing-machine-parts","name":"Washing Machine Parts","slug":"washing-machine-parts","description":"Parts and accessories for washing machines.","imageUrl":null,"isActive":true,"displayOrder":2},
+  {"id":"refrigerator-parts","name":"Refrigerator Parts","slug":"refrigerator-parts","description":"Components and accessories for refrigerators.","imageUrl":null,"isActive":true,"displayOrder":3},
+  {"id":"appliances","name":"Home Appliances","slug":"appliances","description":"New, seconds and pre-owned appliances.","imageUrl":null,"isActive":true,"displayOrder":4}
+]

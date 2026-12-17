@@ -1,0 +1,33 @@
+{
+  "businessName":"Your Appliance Store",
+  "logoUrl":null,
+  "tagline":"Appliance parts and product enquiries",
+  "description":"Enquire about air-conditioner parts, washing-machine parts and selected home appliances.",
+  "phone":"",
+  "whatsappNumber":"",
+  "email":"",
+  "address":"",
+  "mapUrl":"",
+  "workingHours":"Please contact us for availability.",
+  "facebookUrl":"",
+  "instagramUrl":"",
+  "youtubeUrl":"",
+  "seoTitle":"Appliance Parts and Home Appliances",
+  "seoDescription":"Enquire about appliance spare parts and selected home appliances.",
+  "currencyCode":"INR",
+  "heroHeadline":"The right parts for the appliances you rely on.",
+  "heroText":"Explore appliance spare parts and enquire about new, seconds and pre-owned products.",
+  "whyChooseUs":[
+    {"title":"Product guidance","text":"Share your appliance model and get help identifying suitable parts."},
+    {"title":"Enquiry made simple","text":"Contact us directly by WhatsApp, phone or email."},
+    {"title":"Changing stock","text":"Ask about current availability for parts and appliances."},
+    {"title":"Multiple categories","text":"Explore parts and selected appliances in one place."}
+  ],
+  "trustHeading":"Need help finding the right part?",
+  "trustText":"Send your appliance brand, model number and a photo of the required part. We can check what is available.",
+  "aboutIntro":"We help customers enquire about appliance spare parts and selected home appliances.",
+  "aboutOffer":"AC parts, washing-machine parts and other appliance-related products.",
+  "aboutParts":"Share your appliance details so the suitable part can be identified.",
+  "aboutRepair":"Availability and compatibility are confirmed on enquiry.",
+  "aboutApproach":"Clear product information and direct customer communication."
+}

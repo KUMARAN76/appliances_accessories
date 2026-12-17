@@ -1,0 +1,20 @@
+{
+  "stage": 4,
+  "name": "Enquiry and communication",
+  "status": "implemented-build-not-verified",
+  "changes": [
+    "Replaced API-backed business settings with public/data/business.json",
+    "Replaced API-backed homepage categories, featured products and services with catalogue repository data",
+    "Replaced API-backed services page with services.json data",
+    "Added static enquiry form with client-side validation",
+    "Added product/service-specific WhatsApp message generation",
+    "Added prefilled mailto email enquiry flow",
+    "Documented static email delivery limitation"
+  ],
+  "verification": {
+    "json_parse": "passed",
+    "zip_integrity": "pending-archive-check",
+    "api_calls_in_public_routes": "none-found-by-source-search",
+    "production_build": "not-run-dependency-install-timeout"
+  }
+}

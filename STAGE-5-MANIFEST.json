@@ -1,0 +1,20 @@
+{
+  "stage": 5,
+  "name": "Remaining public website sections",
+  "added": [
+    "apps/web/src/pages/ProjectsPage.tsx",
+    "apps/web/public/data/projects.json",
+    "STAGE-5-README.md"
+  ],
+  "modified": [
+    "apps/web/src/App.tsx",
+    "apps/web/src/layouts/PublicLayout.tsx",
+    "README.md"
+  ],
+  "notes": [
+    "Existing public pages retained.",
+    "Projects gallery uses JSON and original design tokens/components.",
+    "Sample projects must be replaced with real customer-approved content.",
+    "Production build not executed in this environment."
+  ]
+}

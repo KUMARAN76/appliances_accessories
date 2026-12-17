@@ -1,0 +1,5 @@
+[
+  {"id":"service-ac-parts","name":"AC spare parts sourcing","slug":"ac-spare-parts","summary":"Find compatible parts for your air conditioner.","description":"Share the appliance brand, model and part details so availability can be checked.","iconKey":"ac","isActive":true,"displayOrder":1},
+  {"id":"service-washer-parts","name":"Washing machine spare parts","slug":"washing-machine-spare-parts","summary":"Enquire about washing machine components and accessories.","description":"Share the brand and model to help identify the right component.","iconKey":"washer","isActive":true,"displayOrder":2},
+  {"id":"service-appliances","name":"New and pre-owned appliances","slug":"appliance-enquiry","summary":"Ask about current appliance listings and availability.","description":"Contact us for current stock, condition, photos and pricing.","iconKey":"other","isActive":true,"displayOrder":3}
+]

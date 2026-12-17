@@ -1,0 +1,29 @@
+{
+  "project": "Appliance Parts Static Website",
+  "stage": 1,
+  "status": "foundation-created; build not yet verified in this environment",
+  "preserved": [
+    "original public page components",
+    "PublicLayout",
+    "ApplianceArt",
+    "HeroDiagram",
+    "ProductParts",
+    "Reveal",
+    "Button/Field/States UI components",
+    "original index.css and fonts",
+    "original public routes"
+  ],
+  "removed": [
+    "admin route table",
+    "admin pages",
+    "admin layout",
+    "admin authentication provider"
+  ],
+  "pending": [
+    "JSON data provider",
+    "product/category/service data migration",
+    "static enquiry delivery",
+    "Projects page",
+    "final responsive and production verification"
+  ]
+}

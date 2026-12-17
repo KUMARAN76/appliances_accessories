@@ -1,0 +1,25 @@
+{
+  "stage": 6,
+  "name": "Final verification and deployment readiness",
+  "status": "partially-verified",
+  "verified": [
+    "Stage 5 ZIP extraction",
+    "All 8 public JSON data files parse successfully",
+    "Expected public route components are present",
+    "Public catalogue, settings and projects read static JSON",
+    "No direct API calls found in public pages, enquiry feature, public layout or settings provider"
+  ],
+  "not_verified": [
+    "npm dependency installation (registry access timed out)",
+    "TypeScript check",
+    "Automated tests",
+    "Vite production build",
+    "Browser and responsive testing",
+    "Deployment preview"
+  ],
+  "important": [
+    "No package-lock.json is included; run npm install from the project root locally to generate it",
+    "Replace sample inventory, sample projects and placeholder business contact information before publishing",
+    "Email enquiry uses mailto; direct delivery requires an email service or backend"
+  ]
+}

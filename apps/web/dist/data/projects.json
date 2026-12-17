@@ -1,0 +1,41 @@
+[
+  {
+    "id": "WORK-001",
+    "title": "Split AC installation",
+    "slug": "split-ac-installation",
+    "category": "Air conditioning",
+    "summary": "Example project entry for showcasing an AC installation or completed customer work.",
+    "description": "Add the installation details, appliance model and work completed here when real project photos and information are available.",
+    "date": null,
+    "location": "",
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "WORK-002",
+    "title": "Washing machine service support",
+    "slug": "washing-machine-service-support",
+    "category": "Washing machines",
+    "summary": "Example project entry for washing-machine related work and customer support.",
+    "description": "Replace this sample description with the actual work details and customer-approved photographs.",
+    "date": null,
+    "location": "",
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "WORK-003",
+    "title": "Appliance spare parts supply",
+    "slug": "appliance-spare-parts-supply",
+    "category": "Spare parts",
+    "summary": "Showcase a spare-parts supply or sourcing request completed for a customer.",
+    "description": "Use this section to demonstrate the range of parts supplied, compatibility checks and completed orders.",
+    "date": null,
+    "location": "",
+    "images": [],
+    "featured": false,
+    "status": "published"
+  }
+]
